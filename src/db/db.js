@@ -1,7 +1,9 @@
 const mongoose = require('mongoose');
+require('dotenv').config();
+
 async function connectDB() {
     try {
-        await mongoose.connect("mongodb://db:oooDHWoyw3d4ME1o@ac-yxypbtb-shard-00-00.3vbf8hf.mongodb.net:27017,ac-yxypbtb-shard-00-01.3vbf8hf.mongodb.net:27017,ac-yxypbtb-shard-00-02.3vbf8hf.mongodb.net:27017/?ssl=true&replicaSet=atlas-5iov3m-shard-0&authSource=admin&appName=firstbackend");
+        await mongoose.connect(process.env.MONGO_URI);
         console.log("DB connected successfully");
     } catch (error) {
         console.error("DB connection failed:", error.message);
@@ -10,4 +12,3 @@ async function connectDB() {
 }
 
 module.exports = connectDB;
-

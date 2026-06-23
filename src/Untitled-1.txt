@@ -1,2 +1,0 @@
-mongodb+srv://db:oooDHWoyw3d4ME1o@firstbackend.3vbf8hf.mongodb.net/
-
